@@ -1165,14 +1165,6 @@
       "enabled": true
     },
     {
-      "name": "danganronpa-fabric-1.0.0.jar",
-      "path": "mods/danganronpa-fabric-1.0.0.jar",
-      "url": "https://github.com/Sadoul/darkspark_modpack/releases/download/storage/mods__danganronpa-fabric-1.0.0.jar",
-      "sha1": "f4b22d9e1b7d0ce8e1803f8697620c22dfa33fe7",
-      "size": 91221033,
-      "enabled": true
-    },
-    {
       "name": "DanganverseCharacterSystem.jar",
       "path": "mods/DanganverseCharacterSystem.jar",
       "url": "https://raw.githubusercontent.com/Sadoul/darkspark_modpack/main/mods/DanganverseCharacterSystem.jar",
