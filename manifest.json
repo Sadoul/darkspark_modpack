@@ -1085,14 +1085,6 @@
       "enabled": true
     },
     {
-      "name": "proceed67.jar",
-      "path": "mods/proceed67.jar",
-      "url": "https://raw.githubusercontent.com/Sadoul/darkspark_modpack/main/mods/proceed67.jar",
-      "sha1": "02bbeef04fc57968b774167433d197427341a553",
-      "size": 1327858,
-      "enabled": true
-    },
-    {
       "name": "verseost3ENAA.jar",
       "path": "mods/verseost3ENAA.jar",
       "url": "https://raw.githubusercontent.com/Sadoul/darkspark_modpack/main/mods/verseost3ENAA.jar",
@@ -1168,8 +1160,16 @@
       "name": "DanganverseCharacterSystem.jar",
       "path": "mods/DanganverseCharacterSystem.jar",
       "url": "https://raw.githubusercontent.com/Sadoul/darkspark_modpack/main/mods/DanganverseCharacterSystem.jar",
-      "sha1": "9102c49ba5a4c621e26281e69efca13bf0bbabc2",
-      "size": 394111,
+      "sha1": "8dab1d6ee40d56e3966c416b7969589b0e1ed853",
+      "size": 591897,
+      "enabled": true
+    },
+    {
+      "name": "proceedmod.jar",
+      "path": "mods/proceedmod.jar",
+      "url": "https://raw.githubusercontent.com/Sadoul/darkspark_modpack/main/mods/proceedmod.jar",
+      "sha1": "3e06be35bc9f2a68f9f36423ab9fc3b6bc91cf02",
+      "size": 1341503,
       "enabled": true
     }
   ],
