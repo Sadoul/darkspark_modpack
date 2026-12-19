@@ -1173,14 +1173,6 @@
       "enabled": true
     },
     {
-      "name": "limitedpad2012.jar",
-      "path": "mods/limitedpad2012.jar",
-      "url": "https://github.com/Sadoul/darkspark_modpack/releases/download/storage/mods__limitedpad2012.jar",
-      "sha1": "b62161d1e41b10931f7c444840b3a44dffe3a76a",
-      "size": 26320070,
-      "enabled": true
-    },
-    {
       "name": "connectiblechains-2.5.7+1.20.1.jar",
       "path": "mods/connectiblechains-2.5.7+1.20.1.jar",
       "url": "https://raw.githubusercontent.com/Sadoul/darkspark_modpack/main/mods/connectiblechains-2.5.7+1.20.1.jar",
@@ -1242,6 +1234,14 @@
       "url": "https://raw.githubusercontent.com/Sadoul/darkspark_modpack/main/mods/minecells-2.0.0.jar",
       "sha1": "74ce0ae2e42f7d8b2a9497c3497c3f885bf773a9",
       "size": 5356525,
+      "enabled": true
+    },
+    {
+      "name": "limitedpad2012.jar",
+      "path": "mods/limitedpad2012.jar",
+      "url": "https://github.com/Sadoul/darkspark_modpack/releases/download/storage/mods__limitedpad2012.jar",
+      "sha1": "b62161d1e41b10931f7c444840b3a44dffe3a76a",
+      "size": 26320070,
       "enabled": true
     }
   ],
