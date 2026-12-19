@@ -325,14 +325,6 @@
       "enabled": true
     },
     {
-      "name": "geckolib-fabric-1.20.1-4.4.9.jar",
-      "path": "mods/geckolib-fabric-1.20.1-4.4.9.jar",
-      "url": "https://raw.githubusercontent.com/Sadoul/darkspark_modpack/main/mods/geckolib-fabric-1.20.1-4.4.9.jar",
-      "sha1": "0a140e385c029bbedd5a62903c4b6c7bd451d71b",
-      "size": 1019731,
-      "enabled": true
-    },
-    {
       "name": "handcrafted-fabric-1.20.1-3.0.6.jar",
       "path": "mods/handcrafted-fabric-1.20.1-3.0.6.jar",
       "url": "https://raw.githubusercontent.com/Sadoul/darkspark_modpack/main/mods/handcrafted-fabric-1.20.1-3.0.6.jar",
@@ -1165,14 +1157,6 @@
       "enabled": true
     },
     {
-      "name": "minecells-2.0.0.jar",
-      "path": "mods/minecells-2.0.0.jar",
-      "url": "https://raw.githubusercontent.com/Sadoul/darkspark_modpack/main/mods/minecells-2.0.0.jar",
-      "sha1": "74ce0ae2e42f7d8b2a9497c3497c3f885bf773a9",
-      "size": 5356525,
-      "enabled": true
-    },
-    {
       "name": "proceedmod.jar",
       "path": "mods/proceedmod.jar",
       "url": "https://raw.githubusercontent.com/Sadoul/darkspark_modpack/main/mods/proceedmod.jar",
@@ -1181,43 +1165,27 @@
       "enabled": true
     },
     {
-      "name": "owo-lib-0.11.2+1.20.jar",
-      "path": "mods/owo-lib-0.11.2+1.20.jar",
-      "url": "https://raw.githubusercontent.com/Sadoul/darkspark_modpack/main/mods/owo-lib-0.11.2+1.20.jar",
-      "sha1": "be88938ca5df78271e64bc9f85c3575754f33e2a",
-      "size": 905421,
-      "enabled": true
-    },
-    {
-      "name": "jdturrets-fabric-1.20.1-1.0.3.jar",
-      "path": "mods/jdturrets-fabric-1.20.1-1.0.3.jar",
-      "url": "https://raw.githubusercontent.com/Sadoul/darkspark_modpack/main/mods/jdturrets-fabric-1.20.1-1.0.3.jar",
-      "sha1": "078eef76d92fb272b344956d12c88746acbd2119",
-      "size": 188128,
-      "enabled": true
-    },
-    {
-      "name": "whistle_and_wander-fabric-1.20.1-1.4.6.jar",
-      "path": "mods/whistle_and_wander-fabric-1.20.1-1.4.6.jar",
-      "url": "https://raw.githubusercontent.com/Sadoul/darkspark_modpack/main/mods/whistle_and_wander-fabric-1.20.1-1.4.6.jar",
-      "sha1": "c70eb0abe063d30904377e4d190e48e7d480d108",
-      "size": 566199,
-      "enabled": true
-    },
-    {
-      "name": "fire_extinguisher-fabric-1.20.1-9.2.0.jar",
-      "path": "mods/fire_extinguisher-fabric-1.20.1-9.2.0.jar",
-      "url": "https://raw.githubusercontent.com/Sadoul/darkspark_modpack/main/mods/fire_extinguisher-fabric-1.20.1-9.2.0.jar",
-      "sha1": "07cbc3d011cb73b037e522bf5e7df10304580c26",
-      "size": 433344,
-      "enabled": true
-    },
-    {
       "name": "geckolib-fabric-1.20.1-4.8.6.jar",
       "path": "mods/geckolib-fabric-1.20.1-4.8.6.jar",
       "url": "https://raw.githubusercontent.com/Sadoul/darkspark_modpack/main/mods/geckolib-fabric-1.20.1-4.8.6.jar",
       "sha1": "71a2e848724d8445d60cced5439e40155ce6d23b",
       "size": 976843,
+      "enabled": true
+    },
+    {
+      "name": "limitedpad2012.jar",
+      "path": "mods/limitedpad2012.jar",
+      "url": "https://github.com/Sadoul/darkspark_modpack/releases/download/storage/mods__limitedpad2012.jar",
+      "sha1": "b62161d1e41b10931f7c444840b3a44dffe3a76a",
+      "size": 26320070,
+      "enabled": true
+    },
+    {
+      "name": "connectiblechains-2.5.7+1.20.1.jar",
+      "path": "mods/connectiblechains-2.5.7+1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/Sadoul/darkspark_modpack/main/mods/connectiblechains-2.5.7+1.20.1.jar",
+      "sha1": "fec74b747c842bcf923f675dd0416a8c6b00d595",
+      "size": 504305,
       "enabled": true
     },
     {
@@ -1237,11 +1205,43 @@
       "enabled": true
     },
     {
-      "name": "connectiblechains-2.5.7+1.20.1.jar",
-      "path": "mods/connectiblechains-2.5.7+1.20.1.jar",
-      "url": "https://raw.githubusercontent.com/Sadoul/darkspark_modpack/main/mods/connectiblechains-2.5.7+1.20.1.jar",
-      "sha1": "fec74b747c842bcf923f675dd0416a8c6b00d595",
-      "size": 504305,
+      "name": "fire_extinguisher-fabric-1.20.1-9.2.0.jar",
+      "path": "mods/fire_extinguisher-fabric-1.20.1-9.2.0.jar",
+      "url": "https://raw.githubusercontent.com/Sadoul/darkspark_modpack/main/mods/fire_extinguisher-fabric-1.20.1-9.2.0.jar",
+      "sha1": "07cbc3d011cb73b037e522bf5e7df10304580c26",
+      "size": 433344,
+      "enabled": true
+    },
+    {
+      "name": "whistle_and_wander-fabric-1.20.1-1.4.6.jar",
+      "path": "mods/whistle_and_wander-fabric-1.20.1-1.4.6.jar",
+      "url": "https://raw.githubusercontent.com/Sadoul/darkspark_modpack/main/mods/whistle_and_wander-fabric-1.20.1-1.4.6.jar",
+      "sha1": "c70eb0abe063d30904377e4d190e48e7d480d108",
+      "size": 566199,
+      "enabled": true
+    },
+    {
+      "name": "jdturrets-fabric-1.20.1-1.0.3.jar",
+      "path": "mods/jdturrets-fabric-1.20.1-1.0.3.jar",
+      "url": "https://raw.githubusercontent.com/Sadoul/darkspark_modpack/main/mods/jdturrets-fabric-1.20.1-1.0.3.jar",
+      "sha1": "078eef76d92fb272b344956d12c88746acbd2119",
+      "size": 188128,
+      "enabled": true
+    },
+    {
+      "name": "owo-lib-0.11.2+1.20.jar",
+      "path": "mods/owo-lib-0.11.2+1.20.jar",
+      "url": "https://raw.githubusercontent.com/Sadoul/darkspark_modpack/main/mods/owo-lib-0.11.2+1.20.jar",
+      "sha1": "be88938ca5df78271e64bc9f85c3575754f33e2a",
+      "size": 905421,
+      "enabled": true
+    },
+    {
+      "name": "minecells-2.0.0.jar",
+      "path": "mods/minecells-2.0.0.jar",
+      "url": "https://raw.githubusercontent.com/Sadoul/darkspark_modpack/main/mods/minecells-2.0.0.jar",
+      "sha1": "74ce0ae2e42f7d8b2a9497c3497c3f885bf773a9",
+      "size": 5356525,
       "enabled": true
     }
   ],
